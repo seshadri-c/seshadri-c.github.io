@@ -44,7 +44,6 @@ body.dark-mode .affiliations img { filter:brightness(1.6); }
 .item .title { font-size:15px; font-weight:600; line-height:1.4; margin-bottom:.5rem; }
 .item .venue { color:var(--link); font-size:14px; margin-bottom:.5rem; }
 .item .links { font-size:14px; }
-.item .links a { margin-right:1rem; }
 .item .desc { font-size:14px; color:var(--muted); line-height:1.5; }
 .item .company { color:var(--link); font-size:14px; font-weight:500; }
 .item .meta { font-size:13px; color:var(--muted); margin:.25rem 0 .5rem; }
@@ -72,9 +71,11 @@ section { scroll-margin-top: 24px; }
 @media (max-width:700px) { .item.has-fig { flex-direction:column; } .item.has-fig .fig { flex-basis:auto; width:100%; } }
 
 
-.item .links { display:flex; flex-wrap:nowrap; align-items:baseline; gap:.9rem; white-space:nowrap; }
-.item .links a { margin-right:0; }
-.item .links .venue { color:var(--link); font-size:14px; margin:0; }
-@media (max-width:420px) { .item .links { gap:.6rem; font-size:13px; } .item .links .venue { font-size:13px; } }
+.item .links { display:flex; flex-wrap:wrap; align-items:baseline; white-space:nowrap; }
+.item .links .venue { color:var(--link); font-size:14px; }
+@media (max-width:420px) { .item .links { font-size:13px; } .item .links .venue { font-size:13px; } }
 .right { min-width:0; }
 @media (max-width:860px) { .layout { grid-template-columns:minmax(0,1fr); } .item { overflow-wrap:anywhere; } }
+
+.item .links > * { margin:0 1.25rem 0 0; }
+.item .links > *:last-child { margin-right:0; }
