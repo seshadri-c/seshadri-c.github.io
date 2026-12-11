@@ -3,84 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Seshadri Mazumder - Home</title>
+  <title>Seshadri Mazumder</title>
   <meta name="description" content="Seshadri Mazumder, Ph.D. student in Computer Science at IIIT Hyderabad. Research on sign language recognition, translation and production.">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,400italic">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <nav class="nav"><div class="wrap">
+    <a class="brand" href="index.html">Seshadri Mazumder</a>
+    <ul><li><a href="index.html" class="active">Home</a></li><li><a href="publications.html">Publications</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li></ul>
+  </div></nav>
 
-  <div class="navbar">
-    <div class="inner">
-      <a class="brand" href="index.html">Seshadri Mazumder</a>
-      <ul><li><a href="index.html" class="active">Home</a></li><li><a href="publications.html">Publications</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li></ul>
-    </div>
-  </div>
-
-  <div class="container">
-
-    <section id="home">      <div class="home">
-        <div class="bio">
-          <div class="justify">
-            <p>I am a Ph.D. student in Computer Science &amp; Engineering at
-              <a href="https://www.iiit.ac.in/">IIIT Hyderabad</a>, advised by
-              Prof. C. V. Jawahar and Prof. Vinay P. Namboodiri.
-              My research interests lie in Computer Vision and Machine Learning, and currently I work on sign language:
-              recognition, translation, question answering and production.</p>
-            <p>Previously, I worked on talking-face generation and audio-visual speech enhancement at IIIT Hyderabad,
-              and on simultaneous localisation and mapping from monocular vision at the Indian Statistical Institute, Kolkata.
-              I completed my M.Sc. in Computer Science at
-              <a href="https://www.rkmvu.ac.in/">RKMVERI</a>, Kolkata, and my B.Sc. (Hons.) at
-              <a href="https://www.midnaporecollege.ac.in/">Midnapore College</a>.</p>
-          </div>
-          <p class="center">
-            <a href="mailto:seshadri.mazumder@research.iiit.ac.in">Email</a> /
-            <a href="https://github.com/seshadri-c">GitHub</a> /
-            <a href="https://www.linkedin.com/in/seshadri-c/">LinkedIn</a>
-          </p>
-        </div>
+  <header class="hero"><div class="wrap">
+    <div>
+      <span class="eyebrow">Ph.D. student &middot; IIIT Hyderabad</span>
+      <h1>Seshadri Mazumder</h1>
+      <p class="lede">I work on sign language understanding and generation: recognition, translation, question answering and production. I am advised by Prof. C. V. Jawahar and Prof. Vinay P. Namboodiri.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:seshadri.mazumder@research.iiit.ac.in">Email me</a>
+        <a class="btn" href="https://github.com/seshadri-c">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/seshadri-c/">LinkedIn</a>
       </div>
-    
-    
-      <h3>Selected Publications</h3>
-      <hr>
-      <ul class="brief">
-        <li><b>Translating Sign Language Videos to Talking Faces</b>, ICVGIP 2021 &middot; <a href="https://doi.org/10.1145/3490035.3490286">Paper</a></li>
-        <li><b>SLQA: Towards Realtime Sign Language Question Answering</b></li>
-        <li><b>A Comprehensive Survey on Sign Language Recognition and Translation</b></li>
-        <li><b>Towards Scalable Sign Production</b> (with Aparna Agrawal)</li>
-      </ul>
-      <h4 class="more"><a href="publications.html">See all publications</a></h4>
+      <div class="chips"><span class="chip">Sign language</span><span class="chip">Computer vision</span><span class="chip">Video understanding</span><span class="chip">Machine translation</span></div>
+    </div>
+    <div class="avatar" aria-label="Seshadri Mazumder">SM</div>
+  </div></header>
 
-      <h3>Projects</h3>
-      <hr>
-      <ul class="brief">
-        <li>Neural Unsupervised Paraphrasing</li>
-        <li>Text-to-Image Generation using GANs</li>
-        <li>Visualising and Understanding Convolutional Neural Networks</li>
-      </ul>
-      <h4 class="more"><a href="projects.html">See all projects</a></h4>
-
-      <h3>Experience</h3>
-      <hr>
-      <ul class="brief">
-        <li><b>Ph.D. student</b>, IIIT Hyderabad (2021 &ndash; present)</li>
-        <li><b>Research Assistant</b>, IIIT Hyderabad; <b>Research Intern</b>, ISI Kolkata</li>
-        <li><b>Teaching Assistant</b>, IIIT Hyderabad and RKMVERI; reviewer for ICVGIP and BMVC</li>
-      </ul>
-      <h4 class="more"><a href="experience.html">See all experience</a></h4>
+  <main class="wrap">
+    <section class="block">
+      <div class="sec-head"><h2>Research</h2></div>
+      <div class="grid3">
+        <div class="card"><div class="icon">01</div><h3>Recognition &amp; translation</h3><p>Transformer pipelines that translate sign language video to text, improving the state of the art by 3 BLEU on RWTH-PHOENIX, and a survey of the field.</p></div>
+        <div class="card"><div class="icon">02</div><h3>Question answering</h3><p>SLQA, a realtime system that answers questions in sign language.</p></div>
+        <div class="card"><div class="icon">03</div><h3>Production &amp; synthesis</h3><p>Fluid sign synthesis from a co-articulated gloss dictionary, and translating sign language videos into talking faces.</p></div>
+      </div>
     </section>
 
+    <section class="block">
+      <div class="sec-head"><h2>Selected publications</h2><a href="publications.html">All publications &rarr;</a></div>
+      <div class="pub"><h3>Translating Sign Language Videos to Talking Faces</h3><div class="authors"><b>Seshadri Mazumder</b>, Rudrabha Mukhopadhyay, Vinay P. Namboodiri, C. V. Jawahar</div><div class="venue">Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP), 2021</div><div class="pills"><a class="pill" href="https://doi.org/10.1145/3490035.3490286">Paper</a></div></div>
+      <div class="pub"><h3>SLQA: Towards Realtime Sign Language Question Answering</h3><div class="authors"><b>Seshadri Mazumder</b>, Vinay P. Namboodiri, C. V. Jawahar</div></div>
+    </section>
+
+    <section class="block">
+      <div class="sec-head"><h2>Education</h2><a href="experience.html">Full experience &rarr;</a></div>
+      <div class="rows">
+        <div class="row"><div><b>Ph.D., Computer Science &amp; Engineering</b><div class="sub">IIIT Hyderabad</div></div><div class="when">2021 &ndash; 2027 (expected)</div></div>
+        <div class="row"><div><b>M.Sc., Computer Science</b><div class="sub">RKMVERI, Kolkata</div></div><div class="when">2018 &ndash; 2020</div></div>
+        <div class="row"><div><b>B.Sc. (Hons.), Computer Science</b><div class="sub">Midnapore College (Autonomous)</div></div><div class="when">2015 &ndash; 2018</div></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap">
     <div class="logos">
       <a href="https://www.iiit.ac.in/" title="IIIT Hyderabad"><img src="logos/iiith.png" alt="IIIT Hyderabad"></a>
       <a href="https://www.rkmvu.ac.in/" title="Ramakrishna Mission Vivekananda Educational and Research Institute"><img src="logos/rkmveri.png" alt="RKMVERI"></a>
       <a href="https://www.midnaporecollege.ac.in/" title="Midnapore College"><img src="logos/midnapore.png" alt="Midnapore College"></a>
     </div>
+    <div class="foot">&copy; 2026 Seshadri Mazumder</div>
   </div>
-
-  <div id="footer">
-    <div class="container">&copy; 2026 Seshadri Mazumder.</div>
-  </div>
-
 </body>
 </html>
