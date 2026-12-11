@@ -21,6 +21,10 @@
     .row { display: flex; justify-content: space-between; gap: 16px; }
     .row .when { color: #666; white-space: nowrap; font-size: .93rem; }
     .item { margin-bottom: 14px; }
+    .logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px 40px; margin-top: 56px; padding-top: 28px; border-top: 1px solid #ddd; }
+    .logos a { display: block; }
+    .logos img { height: 64px; width: auto; display: block; opacity: .85; transition: opacity .2s; }
+    .logos img:hover { opacity: 1; }
     footer { color: #999; font-size: .85rem; margin-top: 60px; }
     @media (max-width: 560px) { .row { display: block; } }
   </style>
@@ -147,6 +151,14 @@
         <a href="https://github.com/seshadri-c/Music-Genre-Classification">code</a><br>
         <span class="meta">Mel-spectrogram features with a fine-tuned VGG classifier.</span></div>
     </section>
+
+    <div class="logos">
+      <a href="https://www.iiit.ac.in/" title="IIIT Hyderabad"><img src="logos/iiith.png" alt="IIIT Hyderabad"></a>
+      <a href="https://www.rkmvu.ac.in/" title="Ramakrishna Mission Vivekananda Educational and Research Institute"><img src="logos/rkmveri.png" alt="RKMVERI"></a>
+      <a href="https://www.midnaporecollege.ac.in/" title="Midnapore College"><img src="logos/midnapore.png" alt="Midnapore College"></a>
+      <a href="https://www.isical.ac.in/" title="Indian Statistical Institute"><img src="logos/isi.png" alt="Indian Statistical Institute"></a>
+      <a href="https://www.iitkgp.ac.in/" title="IIT Kharagpur"><img src="logos/iitkgp.png" alt="IIT Kharagpur"></a>
+    </div>
 
     <footer>&copy; Seshadri Mazumder</footer>
   </div>
