@@ -54,3 +54,6 @@ ul.plain li { margin-bottom: 6px; }
   .home .side { display: none; }
 }
   
+ul.brief { padding-left: 22px; margin: 0 0 6px; }
+ul.brief li { margin-bottom: 6px; }
+h4.more { font-size: 16px; margin: 4px 0 0; }
