@@ -61,3 +61,6 @@ body.dark-mode .dark-toggle { background:rgba(26,26,26,.9); }
   .left { position:static; }
   .menu { flex-direction:row; flex-wrap:wrap; gap:14px; width:auto; }
 }
+
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 24px; }
