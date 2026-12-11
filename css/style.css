@@ -32,7 +32,7 @@ hr { border:none; border-top:1px solid var(--line); margin:1.5rem 0; }
 .timeline-text { color:var(--muted); font-size:15px; line-height:1.5; }
 
 .affiliations { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:1rem; margin:1rem 0; }
-.affiliations img { height:40px; width:auto; max-width:140px; object-fit:contain; opacity:.75; transition:opacity .2s; }
+.affiliations img { height:50px; width:auto; max-width:180px; object-fit:contain; opacity:.75; transition:opacity .2s; }
 .affiliations img:hover { opacity:1; }
 .affiliations .sep { color:var(--line); font-size:18px; }
 body.dark-mode .affiliations img { filter:brightness(1.6); }
