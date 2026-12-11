@@ -5,84 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Seshadri Mazumder - Home</title>
   <meta name="description" content="Seshadri Mazumder, Ph.D. student in Computer Science at IIIT Hyderabad. Research on sign language recognition, translation and production.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,400italic">
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { font-family: "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.43; color: #555; background: #fff; margin: 0; padding-top: 70px; }
-    a { color: #158CBA; text-decoration: none; }
-    a:hover, a:focus { text-decoration: underline; }
-
-    /* fixed top navbar */
-    .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: #f8f8f8; border-bottom: 1px solid #e7e7e7; min-height: 50px; }
-    .navbar .inner { max-width: 1000px; margin: 0 auto; padding: 0 15px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
-    .navbar .brand { color: #333; font-size: 20px; line-height: 22px; padding: 14px 0; }
-    .navbar .brand:hover { text-decoration: none; }
-    .navbar ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
-    .navbar li a { display: block; color: #999; padding: 14px 15px; line-height: 22px; }
-    .navbar li a:hover { color: #333; text-decoration: none; }
-
-    .container { max-width: 1000px; margin: 0 auto; padding: 0 15px; }
-    section { scroll-margin-top: 70px; margin-bottom: 24px; }
-    h3, h4 { font-family: inherit; font-weight: 400; color: #222; line-height: 1.1; }
-    h3 { font-size: 26px; margin: 30px 0 0; }
-    h4 { font-size: 20px; margin: 26px 0 10px; }
-    hr { margin: 22px 0; border: 0; border-top: 1px solid #eee; }
-    p { margin: 0 0 11px; }
-    .justify { text-align: justify; }
-    .center { text-align: center; }
-
-    /* home */
-    .home { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; }
-    .home .bio { flex: 1 1 520px; min-width: 0; }
-    .home .side { flex: 0 1 280px; text-align: right; }
-    .home .side img { width: 100%; height: auto; border-radius: 10%; box-shadow: 2px 2px 5px #888; margin: 16px 0 6px; }
-
-    /* publication / project cards */
-    .well { background: #fff; border: 1px solid #e7e7e7; border-radius: 4px; box-shadow: inset 0 2px 0 rgba(0,0,0,.05); padding: 19px; margin-bottom: 20px; }
-    .well pubtit { display: block; font-weight: 700; font-size: 22px; line-height: 1.25; color: #222; margin-bottom: 8px; }
-    .well pubtit a { color: #222; }
-    .well p { margin-bottom: 8px; }
-    .well .venue { color: #555; }
-
-    /* experience */
-    .entry { display: flex; justify-content: space-between; gap: 18px; margin-bottom: 14px; }
-    .entry .when { white-space: nowrap; color: #777; }
-    .entry .what b { color: #333; }
-    ul.plain { padding-left: 22px; margin: 0 0 12px; }
-    ul.plain li { margin-bottom: 6px; }
-
-    /* logos + footer */
-    .logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 44px; margin: 44px 0 36px; padding-top: 28px; border-top: 1px solid #eee; }
-    .logos img { height: 64px; width: auto; display: block; opacity: .85; transition: opacity .2s; }
-    .logos img:hover { opacity: 1; }
-    #footer { background: #f5f5f5; border: 1px solid #e7e7e7; border-width: 0 1px 4px 1px; padding: 18px 0; margin-top: 30px; }
-
-    @media (max-width: 640px) {
-      .entry { display: block; }
-      .home .side { display: none; }
-    }
-  </style>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <div class="navbar">
     <div class="inner">
-      <a class="brand" href="#home">Seshadri Mazumder</a>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-      </ul>
+      <a class="brand" href="index.html">Seshadri Mazumder</a>
+      <ul><li><a href="index.html" class="active">Home</a></li><li><a href="publications.html">Publications</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li></ul>
     </div>
   </div>
 
   <div class="container">
 
-    <section id="home">
-      <div class="home">
+    <section id="home">      <div class="home">
         <div class="bio">
           <div class="justify">
             <p>I am a Ph.D. student in Computer Science &amp; Engineering at
@@ -103,102 +40,7 @@
           </p>
         </div>
       </div>
-    </section>
-
-    <section id="publications">
-      <h3>Publications</h3>
-      <hr>
-
-      <div class="well">
-        <pubtit>Translating Sign Language Videos to Talking Faces</pubtit>
-        <p><em><b>Seshadri Mazumder</b>, Rudrabha Mukhopadhyay, Vinay P. Namboodiri, C. V. Jawahar</em></p>
-        <p class="venue">Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP), 2021</p>
-        <p><a href="https://doi.org/10.1145/3490035.3490286">Paper (ACM DL)</a></p>
-      </div>
-
-      <div class="well">
-        <pubtit>SLQA: Towards Realtime Sign Language Question Answering</pubtit>
-        <p><em><b>Seshadri Mazumder</b>, Vinay P. Namboodiri, C. V. Jawahar</em></p>
-      </div>
-
-      <div class="well">
-        <pubtit>A Comprehensive Survey on Sign Language Recognition and Translation</pubtit>
-        <p><em><b>Seshadri Mazumder</b>, Vinay P. Namboodiri, C. V. Jawahar</em></p>
-      </div>
-
-      <div class="well">
-        <pubtit>Towards Scalable Sign Production: Leveraging Co-Articulated Gloss Dictionary for Fluid Sign Synthesis</pubtit>
-        <p><em>Aparna Agrawal, <b>Seshadri Mazumder</b>, Vinay P. Namboodiri, C. V. Jawahar</em></p>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h3>Projects</h3>
-      <hr>
-
-      <div class="well">
-        <pubtit>Neural Unsupervised Paraphrasing</pubtit>
-        <p class="justify">A sequence-to-sequence Transformer trained on BART predictions as source and ground truth as target, to generate paraphrases without paired data.</p>
-        <p><a href="https://github.com/seshadri-c/Neural-Unsupervised-Paraphrasing">Code</a> / <a href="https://bit.ly/3PkKI73">Report</a></p>
-      </div>
-
-      <div class="well">
-        <pubtit>Text-to-Image Generation using GANs</pubtit>
-        <p class="justify">A DC-GAN implemented and trained from scratch on the Oxford Flowers dataset to generate images conditioned on a sentence.</p>
-        <p><a href="https://github.com/seshadri-c/Text-to-Image-Genration">Code</a></p>
-      </div>
-
-      <div class="well">
-        <pubtit>Visualising and Understanding Convolutional Neural Networks</pubtit>
-        <p class="justify">A layer-wise analysis of AlexNet, VGG16 and VGG19 with different feature augmentations, to explain why large models perform well.</p>
-        <p><a href="https://github.com/seshadri-c/SMAI-Project-2021-Monsoon-Alterant">Code</a></p>
-      </div>
-
-      <div class="well">
-        <pubtit>Shallow-Water Image Enhancement</pubtit>
-        <p class="justify">Underwater image dehazing and colour and contrast correction using relative global histogram stretching with adaptive parameter acquisition.</p>
-        <p><a href="https://github.com/Digital-Image-Processing-IIITH/dip-project-4-pixel-neighbourhood">Code</a></p>
-      </div>
-
-      <div class="well">
-        <pubtit>Music Genre Classification</pubtit>
-        <p class="justify">Mel-spectrogram features passed through a fine-tuned VGG classifier to automate music genre classification.</p>
-        <p><a href="https://github.com/seshadri-c/Music-Genre-Classification">Code</a> / <a href="https://drive.google.com/file/d/1RmzVKQBjfWbzoGTelTJs1rYiNvFbZG59/view?usp=sharing">Report</a></p>
-      </div>
-    </section>
-
-    <section id="experience">
-      <h3>Experience</h3>
-      <hr>
-
-      <h4>Education</h4>
-      <div class="entry"><div class="what"><b>Ph.D. in Computer Science &amp; Engineering</b>, IIIT Hyderabad</div><div class="when">2021 &ndash; 2027 (expected)</div></div>
-      <div class="entry"><div class="what"><b>M.Sc. in Computer Science</b>, Ramakrishna Mission Vivekananda Educational &amp; Research Institute, Kolkata</div><div class="when">2018 &ndash; 2020</div></div>
-      <div class="entry"><div class="what"><b>B.Sc. (Hons.) in Computer Science</b>, Midnapore College (Autonomous)</div><div class="when">2015 &ndash; 2018</div></div>
-
-      <h4>Research Experience</h4>
-      <div class="entry"><div class="what"><b>Research Assistant</b>, IIIT Hyderabad. Advisors: Prof. C. V. Jawahar and Prof. Vinay P. Namboodiri. Re-implemented <em>You Said That?</em> and <em>Deep Audio-Visual Speech Enhancement</em> in PyTorch; built a Transformer pipeline for sign language video-to-text translation that improved the state of the art by 3 BLEU on RWTH-PHOENIX.</div><div class="when"></div></div>
-      <div class="entry"><div class="what"><b>Research Intern</b>, Indian Statistical Institute, Kolkata. Advisor: Prof. Bhabatosh Chanda. Master's thesis on simultaneous localisation and mapping and 3D map estimation from monocular vision (<a href="https://github.com/seshadri-c/Image-Localization-and-Mapping">code</a>, <a href="https://drive.google.com/file/d/1lrzySyqsMnzKxO1TNkdZmlf3Ur-iwSLf/view?usp=sharing">thesis</a>).</div><div class="when">Jan &ndash; Jun 2020</div></div>
-      <div class="entry"><div class="what"><b>Summer Intern</b>, Indian Statistical Institute, Kolkata. Advisors: Prof. Bhabatosh Chanda and Prof. Ranjan Mondal. Real-time face detection (YOLOv4 trained on WIDER) and Siamese-network verification (<a href="https://github.com/seshadri-c/Face-Detection-and-Verification">code</a>, <a href="https://drive.google.com/file/d/1q1UrPykZiGir1UyEz16JJm7-CIuIkBSv/view?usp=sharing">report</a>).</div><div class="when">May &ndash; Jun 2020</div></div>
-      <div class="entry"><div class="what"><b>Intern</b>, IIT Kharagpur. Advisors: Prof. Aurobinda Routray and Prof. Anirban Dasgupta. Android app for meditative sound calming, with signal processing in the back end.</div><div class="when">May &ndash; Jun 2018</div></div>
-
-      <h4>Teaching</h4>
-      <div class="entry"><div class="what"><b>Head Teaching Assistant</b>, Executive training programme on AI/ML for DRDO</div><div class="when">Dec 2023</div></div>
-      <div class="entry"><div class="what"><b>Head Teaching Assistant</b>, Linear Algebra (MA2.101), IIIT Hyderabad. Supervision: Prof. Siddhartha Das and Prof. Chittaranjan Hens.</div><div class="when">Jan &ndash; May 2023</div></div>
-      <div class="entry"><div class="what"><b>Teaching Assistant</b>, Machine Learning (CSEDU), IIIT Hyderabad. Supervision: Prof. C. V. Jawahar. Two batches.</div><div class="when">2022</div></div>
-      <div class="entry"><div class="what"><b>Teaching Assistant</b>, Computer Vision (CS-342), RKMVERI. Supervision: Br. Tamal Mj.</div><div class="when">Jan &ndash; Apr 2020</div></div>
-      <div class="entry"><div class="what"><b>Summer School on Computer Vision</b>, IIIT Hyderabad. Academic and logistic supervision, head TA and live sessions on PyTorch, self-supervised learning, machine translation and Transformers (<a href="https://github.com/seshadri-c/summer_school_cvit_iiith_2021">materials</a>).</div><div class="when">2021, 2022, 2023</div></div>
-
-      <h4>Academic Service</h4>
-      <h4 style="font-size:17px;margin-top:6px">Conference Reviewer</h4>
-      <ul class="plain">
-        <li>ICVGIP 2021, 2022, 2023, 2024</li>
-        <li>BMVC 2021, 2023, 2024</li>
-      </ul>
-      <h4 style="font-size:17px;margin-top:6px">Journal Reviewer</h4>
-      <ul class="plain">
-        <li>PeerJ Computer Science, 2022</li>
-      </ul>
+    
     </section>
 
     <div class="logos">
