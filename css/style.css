@@ -70,3 +70,6 @@ section { scroll-margin-top: 24px; }
 .item.has-fig .fig img { width:100%; height:auto; border:1px solid var(--line); border-radius:6px; display:block; }
 .item.has-fig .body { flex:1; min-width:0; }
 @media (max-width:700px) { .item.has-fig { flex-direction:column; } .item.has-fig .fig { flex-basis:auto; width:100%; } }
+
+.item .venue, .item .links { display:inline-block; margin-right:1rem; vertical-align:baseline; }
+.item .links a:last-child { margin-right:0; }
