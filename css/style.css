@@ -71,5 +71,10 @@ section { scroll-margin-top: 24px; }
 .item.has-fig .body { flex:1; min-width:0; }
 @media (max-width:700px) { .item.has-fig { flex-direction:column; } .item.has-fig .fig { flex-basis:auto; width:100%; } }
 
-.item .venue, .item .links { display:inline-block; margin-right:1rem; vertical-align:baseline; }
-.item .links a:last-child { margin-right:0; }
+
+.item .links { display:flex; flex-wrap:nowrap; align-items:baseline; gap:.9rem; white-space:nowrap; }
+.item .links a { margin-right:0; }
+.item .links .venue { color:var(--link); font-size:14px; margin:0; }
+@media (max-width:420px) { .item .links { gap:.6rem; font-size:13px; } .item .links .venue { font-size:13px; } }
+.right { min-width:0; }
+@media (max-width:860px) { .layout { grid-template-columns:minmax(0,1fr); } .item { overflow-wrap:anywhere; } }
